@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+data/wp_import.csv
+data/niche_log.json
+data/progress.json
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
